@@ -17,7 +17,7 @@ public class webpagetest {
         driver = new ChromeDriver();
         driver.manage().window().maximize();
         Thread.sleep(2000);
-        driver.get("https://nikitha033.github.io/DemoExp-2/");
+        driver.get( "https://nikitha033.github.io/demo_exp3/");
     }
 
     @Test
